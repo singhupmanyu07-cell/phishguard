@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-whois
+dnspython
+playwright
+opencv-python-headless
+scikit-learn
+xgboost
+pandas
+numpy
+joblib
+requests
+tensorflow

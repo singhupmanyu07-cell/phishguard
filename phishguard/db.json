@@ -1,0 +1,262 @@
+{
+  "scans": [
+    {
+      "id": "SCN-3892",
+      "url": "http://192.168.1.100/login.php",
+      "status": "DANGEROUS",
+      "score": 80,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 18, 2026, 10:49"
+    },
+    {
+      "id": "SCN-3891",
+      "url": "13337x.net",
+      "status": "SAFE",
+      "score": 1,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 18, 2026, 10:48"
+    },
+    {
+      "id": "SCN-3890",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "SAFE",
+      "score": 14,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 18, 2026, 10:47"
+    },
+    {
+      "id": "SCN-3889",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "DANGEROUS",
+      "score": 85,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 22:38"
+    },
+    {
+      "id": "SCN-3888",
+      "url": "netmirror.net",
+      "status": "SAFE",
+      "score": 2,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 21:27"
+    },
+    {
+      "id": "SCN-3887",
+      "url": "youtube.com",
+      "status": "SAFE",
+      "score": 1,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 12:25"
+    },
+    {
+      "id": "SCN-3886",
+      "url": "youtube.com",
+      "status": "SAFE",
+      "score": 1,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 11:58"
+    },
+    {
+      "id": "SCN-3885",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "DANGEROUS",
+      "score": 85,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 09:47"
+    },
+    {
+      "id": "SCN-3884",
+      "url": "https://github.com/microsoft",
+      "status": "SAFE",
+      "score": 1,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 09:46"
+    },
+    {
+      "id": "SCN-3883",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "SAFE",
+      "score": 0,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 07:31"
+    },
+    {
+      "id": "SCN-3882",
+      "url": "https://github.com/microsoft",
+      "status": "DANGEROUS",
+      "score": 99,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 07:29"
+    },
+    {
+      "id": "SCN-3881",
+      "url": "https://github.com/microsoft",
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 07:28"
+    },
+    {
+      "id": "SCN-3880",
+      "url": "https://github.com/microsoft",
+      "status": "SAFE",
+      "score": 10,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 07:27"
+    },
+    {
+      "id": "SCN-3879",
+      "url": "https://github.com/microsoft",
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 07:26"
+    },
+    {
+      "id": "SCN-3878",
+      "url": "https://github.com/microsoft",
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 07:25"
+    },
+    {
+      "id": "SCN-3877",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "DANGEROUS",
+      "score": 50,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 07:11"
+    },
+    {
+      "id": "SCN-3876",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "DANGEROUS",
+      "score": 50,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:59"
+    },
+    {
+      "id": "SCN-3875",
+      "url": "http://192.168.1.100/login.php",
+      "status": "DANGEROUS",
+      "score": 50,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:59"
+    },
+    {
+      "id": "SCN-3874",
+      "url": "https://github.com/microsoft",
+      "status": "SAFE",
+      "score": 10,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:57"
+    },
+    {
+      "id": "SCN-3873",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "DANGEROUS",
+      "score": 50,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:57"
+    },
+    {
+      "id": "SCN-3872",
+      "url": "http://192.168.1.100/login.php",
+      "status": "DANGEROUS",
+      "score": 50,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:50"
+    },
+    {
+      "id": "SCN-3871",
+      "url": "https://github.com/microsoft",
+      "status": "SAFE",
+      "score": 10,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:45"
+    },
+    {
+      "id": "SCN-3870",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "DANGEROUS",
+      "score": 50,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:44"
+    },
+    {
+      "id": "SCN-3869",
+      "url": "https://github.com/microsoft",
+      "status": "SAFE",
+      "score": 10,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:44"
+    },
+    {
+      "id": "SCN-3868",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "DANGEROUS",
+      "score": 80,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:41"
+    },
+    {
+      "id": "SCN-3867",
+      "url": "https://github.com/microsoft",
+      "status": "SAFE",
+      "score": 40,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:40"
+    },
+    {
+      "id": "SCN-3866",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "DANGEROUS",
+      "score": 80,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:33"
+    },
+    {
+      "id": "SCN-3865",
+      "url": "https://github.com/microsoft",
+      "status": "SAFE",
+      "score": 40,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:32"
+    },
+    {
+      "id": "SCN-3864",
+      "url": "https://github.com/microsoft",
+      "status": "SAFE",
+      "score": 40,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:31"
+    },
+    {
+      "id": "SCN-3863",
+      "url": "https://github.com/microsoft",
+      "status": "SAFE",
+      "score": 40,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:30"
+    },
+    {
+      "id": "SCN-3862",
+      "url": "youtube.com",
+      "status": "SAFE",
+      "score": 40,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 06:25"
+    },
+    {
+      "id": "SCN-3861",
+      "url": "http://amazon-security-update-verify.com",
+      "status": "DANGEROUS",
+      "score": 80,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 05:49"
+    },
+    {
+      "id": "SCN-3860",
+      "url": "youtube.com",
+      "status": "SAFE",
+      "score": 98,
+      "user": "upmanyu@phishguard.com",
+      "date": "Mar 17, 2026, 04:48"
+    }
+  ]
+}

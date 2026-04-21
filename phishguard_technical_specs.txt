@@ -1,0 +1,38 @@
+# PhishGuard Enterprise: Technical Specifications & Architecture
+
+## 1. Project Overview
+PhishGuard is a high-performance, machine-learning-driven URL intelligence platform designed to detect zero-day phishing threats by combining lexical analysis, network telemetry, and visual computer vision.
+
+## 2. Technology Stack
+*   **Frontend**: React.js (v19) powered by Vite.
+*   **Styling**: Tailwind CSS for modern, responsive UI/UX.
+*   **ML Backend**: FastAPI (Python) for asynchronous high-concurrency analysis.
+*   **Inference Engines**: 
+    *   XGBoost (Extreme Gradient Boosting)
+    *   Random Forest
+    *   TensorFlow/Keras (Visual CNN)
+*   **Database/History Server**: Node.js & Express with JSON-based persistence.
+*   **Crawl Engine**: Playwright (Async API) for headless visual analysis.
+
+## 3. Machine Learning Models
+*   **Lexical Model (XGBoost)**: Analyzes URL structure (e.g., entropy, path depth, special characters, suspicious keywords). 
+*   **Network Model (Random Forest)**: Evaluates DNS health, MX record existence, and domain age via WHOIS telemetry.
+*   **Visual Model (CNN)**: A 64x64x3 Convolutional Neural Network that analyzes webpage screenshot patterns to identify layout spoofing.
+
+## 4. Dataset & Training
+*   **Benign Samples**: Tranco Top 1 Million list.
+    *   *Debiasing*: Benign samples are randomly sampled from the entire 1M list (not just Top 100) and are injected with deep paths (`/wp-admin`, `/secure/auth`) to prevent the model from learning "Long path = Phishing" fallacy.
+*   **Malicious Samples**: OpenPhish real-time global threat feed.
+*   **Training Pipeline**: Automated script (`train_models.py`) handles data ingestion, feature balancing, and model export to `.joblib` and `.keras` formats.
+
+## 5. System Architecture
+*   **Dual Analysis Pipeline**:
+    1.  **Heuristic Mode**: Traditional point-based scoring (0-100).
+    2.  **True ML Engine Mode**: Direct inference using trained XGBoost weights for probabilistic confidence (0.0 - 1.0).
+*   **E2E Workflow**: 
+    Scanner (React) -> ML API (FastAPI) -> Feature Extractors (Python) -> Result -> History Server (Express) -> Local Persistence (db.json).
+
+## 6. Key Features
+*   **Real-time SHAP Explainability**: Explains exactly *why* the AI flagged a URL (e.g., "High entropy", "No MX record").
+*   **Global Safety Hook**: Synchronized color palette across the entire platform (Safe/Emerald, Suspicious/Amber, Danger/Rose).
+*   **Proactive Block Control**: Immediate blacklisting of malicious domains upon detection.
